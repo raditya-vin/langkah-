@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Temukan sepatu pilihanmu di Langkah. Pilih ukuran, masukkan ke keranjang, lalu pesan langsung melalui WhatsApp.">
+  <title>Langkah — Temukan Sepatu Favoritmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Langkah, beranda">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span>langkah<span class="brand-period">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#koleksi">Koleksi</a>
+      <a class="nav-link" href="#tentang">Tentang kami</a>
+    </nav>
+    <a class="cart-button" href="#keranjang" aria-label="Lihat keranjang">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6M10 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+      <span class="cart-label">Keranjang</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LANGKAH BARU, CERITA BARU</p>
+        <h1 id="hero-title">Temukan sepatu<br>yang <span>melangkah</span><br>bersamamu.</h1>
+        <p class="hero-description">Pilihan sepatu nyaman untuk setiap langkah, setiap hari. Temukan pasangan yang paling cocok buatmu.</p>
+        <a class="button button-dark" href="#koleksi">Jelajahi koleksi <span aria-hidden="true">↘</span></a>
+        <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span><span>Nyaman dipakai, mudah dicintai</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Sepatu sneakers merah dengan desain modern">
+        </div>
+        <div class="hero-sticker" aria-label="Koleksi pilihan">
+          <span class="sticker-star" aria-hidden="true">✳</span>
+          <span>STEP INTO<br>YOUR STORY</span>
+        </div>
+        <p class="hero-caption">Koleksi pilihan<br><strong>Spring / Summer '25</strong></p>
+      </div>
+      <div class="hero-index" aria-hidden="true">01 <span></span> 04</div>
+    </section>
+
+    <section class="collection section-wrap" id="koleksi" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> PILIHAN UNTUKMU</p>
+          <h2 id="collection-title">Temukan pasanganmu<span class="brand-period">.</span></h2>
+        </div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="product-search" type="search" placeholder="Cari sepatu..." aria-label="Cari produk">
+        </label>
+      </div>
+      <div class="collection-toolbar">
+        <div class="category-list" role="group" aria-label="Filter kategori">
+          <button class="category-chip active" type="button" data-category="Semua" aria-pressed="true">Semua</button>
+          <button class="category-chip" type="button" data-category="Sneakers" aria-pressed="false">Sneakers</button>
+          <button class="category-chip" type="button" data-category="Lari" aria-pressed="false">Lari</button>
+          <button class="category-chip" type="button" data-category="Kasual" aria-pressed="false">Kasual</button>
+        </div>
+        <span class="product-total" id="product-total"></span>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="values-band" id="tentang" aria-label="Keunggulan Langkah">
+      <div class="value-item"><span class="value-icon" aria-hidden="true">✳</span><div><strong>Nyaman seharian</strong><span>Dibuat untuk menemani harimu</span></div></div>
+      <div class="value-item"><span class="value-icon" aria-hidden="true">↗</span><div><strong>Pilihan berkualitas</strong><span>Material pilihan, gaya maksimal</span></div></div>
+      <div class="value-item"><span class="value-icon" aria-hidden="true">♡</span><div><strong>Pesan dengan mudah</strong><span>Langsung terhubung ke admin kami</span></div></div>
+    </section>
+
+    <section class="cart-section section-wrap" id="keranjang" aria-labelledby="cart-title">
+      <div class="cart-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> HAMPIR JADI MILIKMU</p>
+          <h2 id="cart-title">Keranjang belanja<span class="brand-period">.</span></h2>
+        </div>
+        <span class="cart-item-label" id="cart-item-label">0 produk</span>
+      </div>
+      <div class="cart-layout">
+        <div class="cart-items" id="cart-items"></div>
+        <aside class="order-card" aria-label="Ringkasan pesanan">
+          <h3>Ringkasan pesanan</h3>
+          <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
+          <div class="summary-row"><span>Pengiriman</span><span class="shipping-note">Dikonfirmasi admin</span></div>
+          <div class="summary-divider"></div>
+          <div class="summary-row summary-total"><span>Total sementara</span><strong id="cart-total">Rp0</strong></div>
+          <p class="order-hint">Ongkir dan ketersediaan produk akan dikonfirmasi oleh admin melalui WhatsApp.</p>
+          <button class="button button-dark order-button" id="open-checkout" type="button" disabled>
+            Pesan via WhatsApp <span aria-hidden="true">↗</span>
+          </button>
+          <p class="secure-note"><span aria-hidden="true">●</span> Pembayaran diatur langsung dengan admin</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> SIAP MELANGKAH?</p><h2>Langkah kecil,<br>cerita besar.</h2></div>
+      <a class="button button-light" href="#koleksi">Lihat koleksi <span aria-hidden="true">↗</span></a>
+      <span class="closing-spark" aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">L</span><span>langkah<span class="brand-period">.</span></span></a>
+    <p>Temani setiap langkahmu.</p>
+    <span>© 2025 Langkah. Dibuat dengan hati.</span>
+  </footer>
+
+  <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+    <form class="checkout-form" id="checkout-form">
+      <button class="dialog-close" id="close-checkout" type="button" aria-label="Tutup">×</button>
+      <p class="eyebrow"><span class="eyebrow-line"></span> SATU LANGKAH LAGI</p>
+      <h2 id="checkout-title">Detail pemesanan<span class="brand-period">.</span></h2>
+      <p class="dialog-description">Isi detailmu, lalu pesanan akan dikirim ke WhatsApp admin untuk konfirmasi.</p>
+      <label class="field-label" for="customer-name">Nama lengkap</label>
+      <input class="form-field" id="customer-name" name="name" autocomplete="name" required maxlength="80" placeholder="Nama kamu">
+      <label class="field-label" for="customer-phone">Nomor WhatsApp kamu</label>
+      <input class="form-field" id="customer-phone" name="phone" type="tel" autocomplete="tel" required maxlength="24" placeholder="Contoh: 081234567890">
+      <label class="field-label" for="customer-address">Alamat pengiriman</label>
+      <textarea class="form-field address-field" id="customer-address" name="address" autocomplete="street-address" required maxlength="400" rows="3" placeholder="Alamat lengkap beserta kecamatan dan kota"></textarea>
+      <button class="button button-dark order-button" type="submit">Lanjutkan ke WhatsApp <span aria-hidden="true">↗</span></button>
+      <p class="whatsapp-fallback" id="whatsapp-fallback" hidden>Aplikasi WhatsApp tidak terbuka? <a id="whatsapp-web-link" href="#" target="_blank" rel="noopener noreferrer">Coba WhatsApp Web</a> di Chrome atau Edge.</p>
+      <p class="privacy-note">Dengan melanjutkan, detail pesananmu akan dibagikan ke admin melalui WhatsApp.</p>
+    </form>
+  </dialog>
+</body>
+</html>
